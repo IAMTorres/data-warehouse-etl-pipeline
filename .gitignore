@@ -1,0 +1,11 @@
+# Pentaho / Kettle
+*.log
+*.bak
+
+# OS
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Word documents (optional - remove if you want to keep it)
+# *.docx
